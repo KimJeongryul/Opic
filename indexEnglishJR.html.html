@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="땡률이의 영어 일기" />
+  <meta name="theme-color" content="#E8F7E4" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23EFFBE9'/%3E%3Cstop offset='100%25' stop-color='%23C7EBC0'/%3E%3C/linearGradient%3E%3ClinearGradient id='body' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0%25' stop-color='%23A8F07A'/%3E%3Cstop offset='100%25' stop-color='%2378D44E'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='180' height='180' rx='44' fill='url(%23bg)'/%3E%3Ccircle cx='146' cy='40' r='10' fill='%23FFE066'/%3E%3Ccircle cx='34' cy='50' r='6' fill='%23FFFFFF' opacity='0.85'/%3E%3Ccircle cx='142' cy='140' r='7' fill='%23FFFFFF' opacity='0.8'/%3E%3Cellipse cx='90' cy='146' rx='44' ry='10' fill='%231E4D1B' opacity='0.12'/%3E%3Cpath d='M90 36C104 36 112 52 123 56C134 60 150 56 155 66C160 76 150 90 150 101C150 112 159 125 152 135C145 145 129 140 118 144C107 148 101 154 90 154C79 154 73 148 62 144C51 140 35 145 28 135C21 125 30 112 30 101C30 90 20 76 25 66C30 56 46 60 57 56C68 52 76 36 90 36Z' fill='url(%23body)' stroke='%231E4D1B' stroke-width='5' stroke-linejoin='round'/%3E%3Ccircle cx='72' cy='92' r='7.5' fill='%231B241A'/%3E%3Ccircle cx='108' cy='92' r='7.5' fill='%231B241A'/%3E%3Ccircle cx='69.5' cy='89.5' r='2.5' fill='%23FFFFFF'/%3E%3Ccircle cx='105.5' cy='89.5' r='2.5' fill='%23FFFFFF'/%3E%3Cellipse cx='58' cy='105' rx='9' ry='5.5' fill='%23FFA3A3' opacity='0.75'/%3E%3Cellipse cx='122' cy='105' rx='9' ry='5.5' fill='%23FFA3A3' opacity='0.75'/%3E%3Cpath d='M78 106C83 114 97 114 102 106' stroke='%231B241A' stroke-width='5' stroke-linecap='round' fill='none'/%3E%3Cpath d='M86 38C84 24 94 18 104 22C98 30 94 34 90 38Z' fill='%234F9E3A' stroke='%231E4D1B' stroke-width='3.5' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23EFFBE9'/%3E%3Cstop offset='100%25' stop-color='%23C7EBC0'/%3E%3C/linearGradient%3E%3ClinearGradient id='body' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0%25' stop-color='%23A8F07A'/%3E%3Cstop offset='100%25' stop-color='%2378D44E'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='180' height='180' rx='44' fill='url(%23bg)'/%3E%3Ccircle cx='146' cy='40' r='10' fill='%23FFE066'/%3E%3Ccircle cx='34' cy='50' r='6' fill='%23FFFFFF' opacity='0.85'/%3E%3Ccircle cx='142' cy='140' r='7' fill='%23FFFFFF' opacity='0.8'/%3E%3Cellipse cx='90' cy='146' rx='44' ry='10' fill='%231E4D1B' opacity='0.12'/%3E%3Cpath d='M90 36C104 36 112 52 123 56C134 60 150 56 155 66C160 76 150 90 150 101C150 112 159 125 152 135C145 145 129 140 118 144C107 148 101 154 90 154C79 154 73 148 62 144C51 140 35 145 28 135C21 125 30 112 30 101C30 90 20 76 25 66C30 56 46 60 57 56C68 52 76 36 90 36Z' fill='url(%23body)' stroke='%231E4D1B' stroke-width='5' stroke-linejoin='round'/%3E%3Ccircle cx='72' cy='92' r='7.5' fill='%231B241A'/%3E%3Ccircle cx='108' cy='92' r='7.5' fill='%231B241A'/%3E%3Ccircle cx='69.5' cy='89.5' r='2.5' fill='%23FFFFFF'/%3E%3Ccircle cx='105.5' cy='89.5' r='2.5' fill='%23FFFFFF'/%3E%3Cellipse cx='58' cy='105' rx='9' ry='5.5' fill='%23FFA3A3' opacity='0.75'/%3E%3Cellipse cx='122' cy='105' rx='9' ry='5.5' fill='%23FFA3A3' opacity='0.75'/%3E%3Cpath d='M78 106C83 114 97 114 102 106' stroke='%231B241A' stroke-width='5' stroke-linecap='round' fill='none'/%3E%3Cpath d='M86 38C84 24 94 18 104 22C98 30 94 34 90 38Z' fill='%234F9E3A' stroke='%231E4D1B' stroke-width='3.5' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <title>땡률이의 영어 일기</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" />
+  <style>
+    :root {
+      --bg: #f6f8f4;
+      --primary: #1f5a2e;
+      --primary-hover: #174623;
+      --primary-soft: #e6efe5;
+      --text: #1b241d;
+      --muted: #617063;
+      --border: #dfe7dc;
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html, body {
+      margin: 0; padding: 0;
+      background: #e5ebe2; color: var(--text);
+      font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif;
+      overflow-x: hidden;
+    }
+    body { display: flex; justify-content: center; min-height: 100vh; }
+    #app {
+      width: 100%; max-width: 480px; min-height: 100vh;
+      background: var(--bg); position: relative;
+      display: flex; flex-direction: column;
+      box-shadow: 0 12px 36px rgba(31, 90, 46, 0.12);
+    }
+    .safe-top { padding-top: max(16px, env(safe-area-inset-top)); }
+    .safe-bottom { padding-bottom: max(12px, env(safe-area-inset-bottom)); }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .spinner { animation: spin 0.8s linear infinite; }
+    .word-tap { border-bottom: 1.5px dashed #82b37d; cursor: pointer; }
+    .word-tap:active { background: #e6efe5; border-radius: 4px; }
+    @keyframes shake {
+      0%, 100% { transform: translateX(0); }
+      25% { transform: translateX(-6px); }
+      75% { transform: translateX(6px); }
+    }
+    .shake { animation: shake 0.28s ease; }
+  </style>
+</head>
+<body>
+  <div id="app">
+    <main id="main-content" class="flex-1 overflow-y-auto no-scrollbar pb-24"></main>
+
+    <!-- 하단 4개 탭 네비게이션 -->
+    <nav class="fixed bottom-0 w-full max-w-[480px] bg-white/95 backdrop-blur-md border-t border-[#dfe7dc] z-30 safe-bottom shadow-[0_-4px_16px_rgba(31,90,46,0.05)]">
+      <div class="grid grid-cols-4 h-[60px]">
+        <button data-tab="diary" class="nav-btn flex flex-col items-center justify-center gap-0.5 text-[11px] font-bold transition-colors">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+          <span>다이어리</span>
+        </button>
+        <button data-tab="roleplay" class="nav-btn flex flex-col items-center justify-center gap-0.5 text-[11px] font-bold transition-colors">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+          <span>롤플레이</span>
+        </button>
+        <button data-tab="library" class="nav-btn flex flex-col items-center justify-center gap-0.5 text-[11px] font-bold transition-colors">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 8v13H3V8"></path><path d="M1 3h22v5H1z"></path><path d="M10 12h4"></path></svg>
+          <span>라이브러리</span>
+        </button>
+        <button data-tab="settings" class="nav-btn flex flex-col items-center justify-center gap-0.5 text-[11px] font-bold transition-colors">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.604.852.997 1.51 1H21a2 2 0 0 1 0 4h-.09c-.658.003-1.25.396-1.51 1z"></path></svg>
+          <span>설정</span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- 전체화면 오버레이 모달 (작성기 / 스튜디오 / 롤플레이 채팅) -->
+    <div id="overlay-modal" class="hidden fixed inset-0 z-40 flex justify-center bg-black/40 backdrop-blur-[2px]">
+      <div id="overlay-content" class="w-full max-w-[480px] h-full bg-[#f6f8f4] flex flex-col shadow-2xl overflow-hidden"></div>
+    </div>
+
+    <!-- 단어 뜻 미니 팝업 (바텀시트) -->
+    <div id="word-popup" class="hidden fixed inset-0 z-50 flex items-end justify-center bg-black/30" onclick="if(event.target===this)closeWordPopup()">
+      <div class="w-full max-w-[480px] bg-white rounded-t-[24px] p-5 shadow-2xl space-y-3 safe-bottom">
+        <div class="flex items-start justify-between gap-2">
+          <div>
+            <p id="wp-word" class="text-[20px] font-extrabold text-[#1f5a2e]"></p>
+            <p id="wp-meaning" class="text-[14px] font-bold text-[#1b241d] mt-0.5"></p>
+          </div>
+          <div class="flex gap-1.5">
+            <button onclick="speak(document.getElementById('wp-word').textContent, 0.9)" class="px-3 py-1.5 rounded-full bg-[#e6efe5] text-[#1f5a2e] text-[12px] font-bold">🔊 듣기</button>
+            <button onclick="closeWordPopup()" class="w-8 h-8 rounded-full bg-[#f1f5ef] font-bold">✕</button>
+          </div>
+        </div>
+        <p id="wp-tip" class="text-[12.5px] text-[#617063] leading-relaxed bg-[#f6f8f4] rounded-xl p-3"></p>
+        <button onclick="savePopupWord()" class="w-full py-2.5 rounded-xl bg-[#1f5a2e] text-white text-[13px] font-bold">+ 내 단어장에 저장</button>
+      </div>
+    </div>
+
+    <!-- 로딩 모달 -->
+    <div id="loading-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center bg-black/45 backdrop-blur-sm px-6">
+      <div class="w-full max-w-[280px] bg-white rounded-[24px] p-6 flex flex-col items-center text-center shadow-2xl">
+        <div class="w-11 h-11 rounded-full border-4 border-[#e6efe5] border-t-[#1f5a2e] spinner mb-3"></div>
+        <p id="loading-title" class="text-[15px] font-extrabold text-[#1b241d]">처리 중...</p>
+        <p id="loading-sub" class="text-[12px] text-[#617063] mt-1">잠시만 기다려 주세요</p>
+      </div>
+    </div>
+
+    <!-- 토스트 -->
+    <div id="toast" class="hidden fixed bottom-20 left-1/2 -translate-x-1/2 z-50 bg-[#1b241d]/92 text-white text-[12.5px] font-semibold px-4 py-2 rounded-full shadow-lg max-w-[90vw] text-center"></div>
+  </div>
+
+  <script>
+    const STORE_KEY = 'ttaeng_diary_pro_v2';
+    const API_KEY_STORAGE = 'ttaeng_api_key_v2';
+    const MODEL_CHAIN = ['gemini-2.5-flash', 'gemini-2.0-flash', 'gemini-1.5-flash'];
+    const MAX_PHOTOS = 12;
+
+    const ROLEPLAY_TOPICS = [
+      { id: 'cafe', tag: '#일상', title: '카페 주문하기', openingEn: 'Hi! What can I get started for you today?', openingKo: '안녕하세요! 오늘 어떤 메뉴로 준비해 드릴까요?' },
+      { id: 'gym', tag: '#운동', title: '헬스장 첫 방문', openingEn: 'Welcome to the gym! What are your fitness goals?', openingKo: '헬스장에 오신 걸 환영해요! 운동 목표가 무엇인가요?' }
+    ];
+
+    function lsGet(k, fb = '') { try { const v = localStorage.getItem(k); return v === null ? fb : v; } catch (e) { return fb; } }
+    function lsSet(k, v) { try { localStorage.setItem(k, v); return true; } catch (e) { return false; } }
+    function getEmptyStore() { return { diaries: [], vocab: [], xp: 0, streak: 0, lastDate: '' }; }
+    function loadStore() {
+      try {
+        const raw = lsGet(STORE_KEY, '');
+        const p = raw ? JSON.parse(raw) : null;
+        return p && Array.isArray(p.diaries) ? { ...getEmptyStore(), ...p } : getEmptyStore();
+      } catch (e) { return getEmptyStore(); }
+    }
+    function saveStore() { lsSet(STORE_KEY, JSON.stringify(state.store)); }
+
+    const now = new Date();
+    const todayIso = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
+
+    const state = {
+      tab: 'diary',
+      viewYear: now.getFullYear(),
+      viewMonth: now.getMonth() + 1,
+      diaryFilter: 'all', // 'all' | 'written'
+      diarySort: 'asc',   // 'asc' (1일부터) | 'desc' (최신순)
+      store: loadStore(),
+      draft: null,
+      study: { diaryId: null, mode: 'block', idx: 0, combo: 0, wrongQueue: [], tokens: [], built: [], checked: false, correct: false, flags: [], blankPicked: null, blankChecked: false, shadowHidden: {} },
+      rp: { topic: null, messages: [] },
+      wpCurrent: { word: '', meaning: '', tip: '' }
+    };
+
+    function formatKoDate(iso) {
+      const d = new Date(iso + 'T00:00:00');
+      const days = ['일','월','화','수','목','금','토'];
+      return isNaN(d.getTime()) ? iso : `${d.getMonth() + 1}월 ${d.getDate()}일 (${days[d.getDay()]})`;
+    }
+    function esc(s) { return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;'); }
+    function showToast(m, ms = 2000) {
+      const el = document.getElementById('toast');
+      el.textContent = m; el.classList.remove('hidden');
+      clearTimeout(window._tt); window._tt = setTimeout(() => el.classList.add('hidden'), ms);
+    }
+    function showLoading(t = '처리 중...', s = '잠시만 기다려 주세요') {
+      document.getElementById('loading-title').textContent = t;
+      document.getElementById('loading-sub').textContent = s;
+      document.getElementById('loading-modal').classList.remove('hidden');
+    }
+    function hideLoading() { document.getElementById('loading-modal').classList.add('hidden'); }
+    function openOverlay(html) {
+      document.getElementById('overlay-content').innerHTML = html;
+      document.getElementById('overlay-modal').classList.remove('hidden');
+    }
+    function closeOverlay() {
+      document.getElementById('overlay-modal').classList.add('hidden');
+      renderMain();
+    }
+    function speak(text, rate = 1.0) {
+      if (!text || !('speechSynthesis' in window)) return;
+      try { window.speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(text); u.lang = 'en-US'; u.rate = rate; window.speechSynthesis.speak(u); } catch (e) {}
+    }
+    function norm(w) { return String(w || '').toLowerCase().replace(/[^a-z0-9']/g, ''); }
+    function tokenize(en) { return String(en || '').trim().replace(/[.!?]+$/g, '').split(/\s+/).filter(Boolean); }
+    function splitSents(t) { return String(t || '').replace(/\n+/g, ' ').split(/(?<=[.!?])\s+/).map(x => x.trim()).filter(Boolean); }
+    function shuffle(arr) { const a = [...arr]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+    function parseJsonSafe(raw) {
+      let s = String(raw || '').trim().replace(/^```(?:json)?\s*/i, '').replace(/\s*```$/i, '').trim();
+      try { return JSON.parse(s); } catch (e) { const m = s.match(/\{[\s\S]*\}/); if (m) return JSON.parse(m[0]); throw new Error('JSON 파싱 실패'); }
+    }
+    function getMascotSVG(size = 44) {
+      return `<svg width="${size}" height="${size}" viewBox="0 0 180 180" fill="none"><path d="M90 36C104 36 112 52 123 56C134 60 150 56 155 66C160 76 150 90 150 101C150 112 159 125 152 135C145 145 129 140 118 144C107 148 101 154 90 154C79 154 73 148 62 144C51 140 35 145 28 135C21 125 30 112 30 101C30 90 20 76 25 66C30 56 46 60 57 56C68 52 76 36 90 36Z" fill="#9AE66E" stroke="#1E4D1B" stroke-width="6"/><circle cx="72" cy="92" r="7.5" fill="#1B241A"/><circle cx="108" cy="92" r="7.5" fill="#1B241A"/><circle cx="69.5" cy="89.5" r="2.5" fill="#fff"/><circle cx="105.5" cy="89.5" r="2.5" fill="#fff"/><ellipse cx="58" cy="105" rx="9" ry="5.5" fill="#FFA3A3" opacity="0.8"/><ellipse cx="122" cy="105" rx="9" ry="5.5" fill="#FFA3A3" opacity="0.8"/><path d="M78 106C83 114 97 114 102 106" stroke="#1B241A" stroke-width="5" stroke-linecap="round"/></svg>`;
+    }
+    function compressTo512(file) {
+      return new Promise((resolve, reject) => {
+        const r = new FileReader();
+        r.onerror = () => reject(new Error('읽기 실패'));
+        r.onload = ev => {
+          const img = new Image();
+          img.onerror = () => reject(new Error('이미지 실패'));
+          img.onload = () => {
+            let { width: w, height: h } = img;
+            const max = 512;
+            if (w > max || h > max) { if (w >= h) { h = Math.round(h * max / w); w = max; } else { w = Math.round(w * max / h); h = max; } }
+            const c = document.createElement('canvas'); c.width = w; c.height = h;
+            c.getContext('2d').drawImage(img, 0, 0, w, h);
+            resolve(c.toDataURL('image/jpeg', 0.6));
+          };
+          img.src = ev.target.result;
+        };
+        r.readAsDataURL(file);
+      });
+    }
+    function splitDataUrl(url) { const m = String(url || '').match(/^data:(image\/[a-zA-Z0-9.+-]+);base64,(.+)$/); return m ? { mimeType: m[1], data: m[2] } : null; }
+
+    function linkWords(enText) {
+      return String(enText || '').split(/(\s+)/).map(part => {
+        if (/^\s+$/.test(part)) return part;
+        const clean = part.replace(/^[^a-zA-Z0-9']+|[^a-zA-Z0-9']+$/g, '');
+        if (!clean || clean.length < 2) return esc(part);
+        const safeSent = esc(enText).replace(/'/g, '&#39;');
+        const safeWord = esc(clean).replace(/'/g, '&#39;');
+        return `<span class="word-tap" onclick="event.stopPropagation();openWordPopup('${safeWord}','${safeSent}')">${esc(part)}</span>`;
+      }).join('');
+    }
+
+    async function callGemini(contents, jsonMode = true) {
+      const key = lsGet(API_KEY_STORAGE, '').trim();
+      if (!key) throw new Error('설정 탭에서 Gemini API 키를 먼저 저장해 주세요.');
+      let lastErr = '';
+      for (const model of MODEL_CHAIN) {
+        try {
+          const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(key)}`;
+          const res = await fetch(url, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              contents,
+              generationConfig: { temperature: 0.4, maxOutputTokens: 1500, ...(jsonMode ? { responseMimeType: 'application/json' } : {}) }
+            })
+          });
+          const raw = await res.text();
+          let data = null; try { data = JSON.parse(raw); } catch (e) {}
+          if (!res.ok) { lastErr = data?.error?.message || `HTTP ${res.status}`; continue; }
+          const text = data?.candidates?.[0]?.content?.parts?.[0]?.text || '';
+          if (text) return text;
+        } catch (err) { lastErr = err.message; }
+      }
+      throw new Error(lastErr || 'AI 응답 실패');
+    }
+
+    async function openWordPopup(word, sentence) {
+      speak(word, 0.9);
+      state.wpCurrent = { word, meaning: '뜻을 찾는 중...', tip: sentence };
+      document.getElementById('wp-word').textContent = word;
+      document.getElementById('wp-meaning').textContent = '뜻을 찾는 중...';
+      document.getElementById('wp-tip').textContent = `예문: ${sentence}`;
+      document.getElementById('word-popup').classList.remove('hidden');
+
+      const saved = state.store.vocab.find(v => v.word.toLowerCase() === word.toLowerCase());
+      if (saved) {
+        state.wpCurrent = saved;
+        document.getElementById('wp-meaning').textContent = saved.meaning;
+        document.getElementById('wp-tip').textContent = saved.tip || sentence;
+        return;
+      }
+      try {
+        const txt = await callGemini([{ role: 'user', parts: [{ text: `단어 "${word}"가 문장 "${sentence}"에서 쓰인 뜻과 짧은 설명을 JSON으로 답해줘: {"meaning":"한국어 뜻(짧게)","tip":"문맥/활용 팁 1줄"}` }] }], true);
+        const obj = parseJsonSafe(txt);
+        state.wpCurrent = { word, meaning: obj.meaning || '뜻 확인 필요', tip: obj.tip || sentence };
+        document.getElementById('wp-meaning').textContent = state.wpCurrent.meaning;
+        document.getElementById('wp-tip').textContent = state.wpCurrent.tip;
+      } catch (e) {
+        document.getElementById('wp-meaning').textContent = 'API 키를 설정하면 AI 뜻을 볼 수 있어요.';
+      }
+    }
+    function closeWordPopup() { document.getElementById('word-popup').classList.add('hidden'); }
+    function savePopupWord() {
+      const w = state.wpCurrent;
+      if (!w.word) return;
+      if (!state.store.vocab.some(v => v.word.toLowerCase() === w.word.toLowerCase())) {
+        state.store.vocab.unshift({ ...w });
+        saveStore();
+        showToast(`"${w.word}" 단어장에 저장됨!`);
+      } else {
+        showToast('이미 저장된 단어예요.');
+      }
+      closeWordPopup();
+    }
+
+    function setTab(tab) {
+      state.tab = tab;
+      document.querySelectorAll('.nav-btn').forEach(b => {
+        const on = b.dataset.tab === tab;
+        b.classList.toggle('text-[#1f5a2e]', on);
+        b.classList.toggle('text-[#96a398]', !on);
+      });
+      renderMain();
+    }
+    function renderMain() {
+      const el = document.getElementById('main-content');
+      if (state.tab === 'diary') renderDiaryTab(el);
+      else if (state.tab === 'roleplay') renderRoleplayTab(el);
+      else if (state.tab === 'library') renderLibraryTab(el);
+      else renderSettingsTab(el);
+    }
+
+    // ---------- 1. 다이어리 탭 ----------
+    function renderDiaryTab(el) {
+      const y = state.viewYear, m = state.viewMonth;
+      const days = new Date(y, m, 0).getDate();
+      const dn = ['일','월','화','수','목','금','토'];
+      let cells = [];
+      for (let d = 1; d <= days; d++) {
+        const iso = `${y}-${String(m).padStart(2,'0')}-${String(d).padStart(2,'0')}`;
+        cells.push({ iso, d, name: dn[new Date(y, m - 1, d).getDay()], entry: state.store.diaries.find(x => x.date === iso) });
+      }
+      if (state.diarySort === 'desc') cells.reverse();
+
+      const writtenList = [...state.store.diaries].sort((a, b) => state.diarySort === 'asc' ? a.date.localeCompare(b.date) : b.date.localeCompare(a.date));
+
+      el.innerHTML = `
+        <div class="safe-top px-4 pb-6 space-y-3.5">
+          <header class="flex items-center justify-between">
+            <div class="flex items-center gap-2">
+              <button onclick="state.viewMonth--;if(state.viewMonth<1){state.viewMonth=12;state.viewYear--;}renderMain();" class="w-8 h-8 rounded-full bg-white border border-[#dfe7dc] text-[#1f5a2e] font-bold">‹</button>
+              <h1 class="text-[19px] font-extrabold">${String(y).slice(-2)}년 ${m}월</h1>
+              <button onclick="state.viewMonth++;if(state.viewMonth>12){state.viewMonth=1;state.viewYear++;}renderMain();" class="w-8 h-8 rounded-full bg-white border border-[#dfe7dc] text-[#1f5a2e] font-bold">›</button>
+            </div>
+            <span class="text-[12px] font-bold bg-white border border-[#dfe7dc] px-3 py-1 rounded-full">내 일기 <b class="text-[#1f5a2e]">${state.store.diaries.length}</b></span>
+          </header>
+
+          <!-- 귀여운 수푸리 인사 카드 -->
+          <div class="bg-white rounded-[22px] p-3.5 border border-[#dfe7dc] shadow-sm flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2.5">
+              ${getMascotSVG(46)}
+              <div>
+                <p class="text-[11px] font-bold text-[#1f5a2e]">🌿 땡률이의 영어 일기</p>
+                <p class="text-[14px] font-extrabold leading-tight">오늘의 사진 일기 써볼까?</p>
+              </div>
+            </div>
+            <button onclick="openWriter('${todayIso}')" class="px-4 py-2 rounded-full bg-[#1f5a2e] text-white text-[13px] font-extrabold shrink-0">쓰기 ✏️</button>
+          </div>
+
+          <!-- 전체 달력 / 쓴 일기만 + 정렬 토글 -->
+          <div class="flex items-center justify-between gap-2">
+            <div class="flex bg-[#e6efe5] p-1 rounded-xl gap-1">
+              <button onclick="state.diaryFilter='all';renderMain();" class="px-3 py-1.5 rounded-lg text-[12px] font-bold ${state.diaryFilter==='all'?'bg-white text-[#1f5a2e] shadow-sm':'text-[#617063]'}">📅 전체 달력</button>
+              <button onclick="state.diaryFilter='written';renderMain();" class="px-3 py-1.5 rounded-lg text-[12px] font-bold ${state.diaryFilter==='written'?'bg-white text-[#1f5a2e] shadow-sm':'text-[#617063]'}">✍️ 쓴 일기만 (${state.store.diaries.length})</button>
+            </div>
+            <button onclick="state.diarySort=state.diarySort==='asc'?'desc':'asc';renderMain();" class="px-2.5 py-1.5 rounded-xl bg-white border border-[#dfe7dc] text-[11.5px] font-bold text-[#1f5a2e]">
+              ${state.diarySort === 'asc' ? '1일부터 ↑' : '최신순 ↓'}
+            </button>
+          </div>
+
+          ${state.diaryFilter === 'written' ? `
+            <div class="space-y-2.5">
+              ${writtenList.length ? writtenList.map(d => `
+                <div class="bg-white rounded-[18px] p-3 border border-[#dfe7dc] flex gap-3 items-center shadow-sm">
+                  <div class="w-16 h-16 rounded-xl overflow-hidden bg-[#e6efe5] shrink-0 flex items-center justify-center">
+                    ${d.photos?.[0] ? `<img src="${d.photos[0]}" class="w-full h-full object-cover" />` : '<span class="text-[20px]">📝</span>'}
+                  </div>
+                  <div class="flex-1 min-w-0">
+                    <div class="flex items-center gap-1.5">
+                      <span class="text-[12px] font-extrabold text-[#1f5a2e]">${esc(formatKoDate(d.date))}</span>
+                      <span class="text-[10.5px] font-bold bg-[#e6efe5] text-[#1f5a2e] px-2 py-0.5 rounded-full">${esc(d.hashtag || '#일상')}</span>
+                    </div>
+                    <p class="text-[12.5px] text-[#617063] truncate mt-0.5">${esc(d.ko || d.en || '')}</p>
+                    <div class="flex gap-1.5 mt-1.5">
+                      <button onclick="openWriter('${d.date}')" class="px-2.5 py-1 rounded-lg bg-[#f1f5ef] text-[11px] font-bold">보기/수정</button>
+                      ${d.en ? `<button onclick="openStudy('${d.date}')" class="px-2.5 py-1 rounded-lg bg-[#1f5a2e] text-white text-[11px] font-bold">🎯 공부하기</button>` : ''}
+                    </div>
+                  </div>
+                </div>
+              `).join('') : `<div class="bg-white rounded-[18px] p-8 text-center border border-[#dfe7dc] text-[13px] text-[#617063]">아직 쓴 일기가 없어요. <b>쓰기</b> 버튼으로 첫 일기를 남겨보세요!</div>`}
+            </div>
+          ` : `
+            <div class="grid grid-cols-3 gap-2.5">
+              ${cells.map(c => c.entry ? `
+                <button onclick="openWriter('${c.iso}')" class="relative aspect-[3/3.6] rounded-[18px] overflow-hidden bg-[#1f5a2e] text-left shadow-sm">
+                  ${c.entry.photos?.[0] ? `<img src="${c.entry.photos[0]}" class="absolute inset-0 w-full h-full object-cover" />` : ''}
+                  <div class="absolute inset-0 bg-gradient-to-b from-black/35 via-transparent to-black/65"></div>
+                  <div class="relative p-2.5 h-full flex flex-col justify-between text-white">
+                    <div><div class="text-[10.5px] opacity-90">${c.name}</div><div class="text-[20px] font-extrabold leading-tight">${c.d}</div></div>
+                    <div class="text-[10.5px] font-bold truncate">${esc(c.entry.hashtag || '#일상')}</div>
+                  </div>
+                </button>
+              ` : `
+                <button onclick="openWriter('${c.iso}')" class="aspect-[3/3.6] rounded-[18px] bg-white border border-[#dfe7dc] p-2.5 flex flex-col justify-between text-left">
+                  <div><div class="text-[10.5px] text-[#7a877b]">${c.name}</div><div class="text-[20px] font-bold text-[#95a296] leading-tight">${c.d}</div></div>
+                  <div class="flex justify-end"><span class="w-6 h-6 rounded-full bg-[#e6efe5] text-[#1f5a2e] flex items-center justify-center font-bold">+</span></div>
+                </button>
+              `).join('')}
+            </div>
+          `}
+        </div>
+      `;
+    }
+
+    // ---------- 일기 작성기 ----------
+    function openWriter(iso) {
+      const ex = state.store.diaries.find(d => d.date === iso);
+      state.draft = ex ? { ...ex, photos: [...(ex.photos || [])] } : { date: iso, photos: [], hashtag: '#일상', insight: '', ko: '', en: '' };
+      renderWriter();
+    }
+    function renderWriter() {
+      const d = state.draft;
+      openOverlay(`
+        <header class="safe-top flex items-center justify-between px-4 pb-3 bg-white border-b border-[#dfe7dc]">
+          <button onclick="closeOverlay()" class="w-9 h-9 rounded-full bg-[#f6f8f4] font-bold">✕</button>
+          <span class="text-[14px] font-extrabold">${esc(formatKoDate(d.date))}</span>
+          <button onclick="saveDraft(true)" class="bg-[#1f5a2e] text-white text-[13px] font-bold px-4 py-1.5 rounded-full">저장</button>
+        </header>
+        <div class="flex-1 overflow-y-auto px-4 py-4 space-y-3.5">
+          <div class="bg-white rounded-[18px] p-3 border border-[#dfe7dc]">
+            <div class="flex justify-between mb-2"><span class="text-[12.5px] font-bold">사진 <b class="text-[#1f5a2e]">${d.photos.length}/${MAX_PHOTOS}</b></span><span class="text-[11px] text-[#617063]">512px 자동 압축</span></div>
+            <input type="file" id="photo-in" accept="image/*" multiple class="hidden" onchange="onPhotoSelect(event)" />
+            <div class="flex gap-2 overflow-x-auto no-scrollbar">
+              ${d.photos.map((s, i) => `<div class="relative w-16 h-16 rounded-xl overflow-hidden shrink-0 border"><img src="${s}" class="w-full h-full object-cover" /><button onclick="state.draft.photos.splice(${i},1);renderWriter();" class="absolute top-0.5 right-0.5 w-5 h-5 rounded-full bg-black/65 text-white text-[10px]">×</button></div>`).join('')}
+              ${d.photos.length < MAX_PHOTOS ? `<button onclick="document.getElementById('photo-in').click()" class="w-16 h-16 rounded-xl bg-[#f6f8f4] border-2 border-dashed border-[#a6bea4] text-[#1f5a2e] shrink-0 font-bold">+</button>` : ''}
+            </div>
+          </div>
+          <button onclick="generateDiaryAI()" class="w-full py-3.5 rounded-[16px] bg-[#1f5a2e] text-white text-[14px] font-extrabold">✨ AI로 행동 예측 & 한·영 일기 생성</button>
+          <div class="bg-white rounded-[18px] p-3.5 border border-[#dfe7dc] space-y-1.5">
+            <span class="text-[12px] font-extrabold">🇰🇷 한국어 일기</span>
+            <textarea rows="4" oninput="state.draft.ko=this.value;" placeholder="한글로 일기를 써보세요." class="w-full text-[14px] bg-transparent focus:outline-none resize-none">${esc(d.ko)}</textarea>
+            <button onclick="translateKoToEn()" class="w-full py-2 rounded-xl bg-amber-50 border border-amber-300 text-amber-800 text-[12px] font-bold">✨ 수정한 한글로 영어 다시 영작하기</button>
+          </div>
+          <div class="bg-white rounded-[18px] p-3.5 border border-[#c8dac6] space-y-1.5">
+            <div class="flex justify-between"><span class="text-[12px] font-extrabold text-[#1f5a2e]">🇺🇸 영어 일기</span><button onclick="speak(state.draft.en,0.95)" class="text-[11px] font-bold bg-[#e6efe5] text-[#1f5a2e] px-2.5 py-0.5 rounded-full">🔊 듣기</button></div>
+            <textarea rows="4" oninput="state.draft.en=this.value;" placeholder="Natural English diary" class="w-full text-[14px] bg-transparent focus:outline-none resize-none">${esc(d.en)}</textarea>
+          </div>
+          ${d.en.trim() ? `<button onclick="saveDraft(false);openStudy(state.draft.date);" class="w-full py-3.5 rounded-[16px] bg-[#1f5a2e] text-white text-[14.5px] font-extrabold">🎯 이 일기로 영어 공부 스튜디오 열기</button>` : ''}
+        </div>
+      `);
+    }
+    async function onPhotoSelect(e) {
+      const files = Array.from(e.target.files || []).slice(0, MAX_PHOTOS - state.draft.photos.length);
+      try { const res = await Promise.all(files.map(compressTo512)); state.draft.photos.push(...res); } catch (err) { showToast('사진 처리 실패'); }
+      e.target.value = ''; renderWriter();
+    }
+    async function generateDiaryAI() {
+      if (!state.draft.photos.length) return showToast('사진을 1장 이상 추가해 주세요.');
+      showLoading('AI 일기 생성 중...', '사진 속 행동을 분석하고 있어요');
+      try {
+        const parts = [{ text: '사진을 분석해 JSON으로만 답해줘: {"hashtag":"#태그","insight":"행동 예측","ko":"자연스러운 한국어 일기 3~4문장","en":"Natural spoken English diary (3-4 sentences)"}' }];
+        state.draft.photos.forEach(s => { const p = splitDataUrl(s); if (p) parts.push({ inlineData: p }); });
+        const obj = parseJsonSafe(await callGemini([{ role: 'user', parts }], true));
+        state.draft.hashtag = obj.hashtag || '#일상';
+        state.draft.insight = obj.insight || '';
+        state.draft.ko = obj.ko || '';
+        state.draft.en = obj.en || '';
+        showToast('일기 생성 완료!');
+      } catch (err) { showToast(err.message); }
+      hideLoading(); renderWriter();
+    }
+    async function translateKoToEn() {
+      if (!state.draft.ko.trim()) return showToast('한글 일기를 먼저 입력해 주세요.');
+      showLoading('영어 다시 영작 중...');
+      try {
+        const obj = parseJsonSafe(await callGemini([{ role: 'user', parts: [{ text: `아래 한국어 일기를 자연스러운 원어민 구어체 영어로 옮겨 JSON으로만 답해줘: {"en":"..."}\n한국어: ${state.draft.ko}` }] }], true));
+        state.draft.en = obj.en || '';
+        showToast('✅ 영작 완료!');
+      } catch (err) { showToast(err.message); }
+      hideLoading(); renderWriter();
+    }
+    function saveDraft(closeAfter) {
+      const d = state.draft;
+      if (!d.ko.trim() && !d.en.trim()) { showToast('내용을 입력해 주세요.'); return; }
+      const entry = { ...d };
+      state.store.diaries = [entry, ...state.store.diaries.filter(x => x.date !== d.date)];
+      saveStore();
+      if (closeAfter) { closeOverlay(); showToast('저장되었어요!'); }
+    }
+
+    // ---------- 영어 공부 스튜디오 ----------
+    function openStudy(dateIso) {
+      const d = state.store.diaries.find(x => x.date === dateIso);
+      if (!d || !d.en.trim()) return showToast('영어 일기가 있는 날만 공부할 수 있어요.');
+      state.study.diaryId = dateIso;
+      state.study.idx = 0;
+      state.study.mode = 'block';
+      state.study.wrongQueue = [];
+      setupStudyBlock(splitSents(d.en)[0] || '');
+      renderStudyOverlay();
+    }
+    function setupStudyBlock(en) {
+      state.study.tokens = shuffle(tokenize(en).map((t, i) => ({ id: i, text: t, used: false })));
+      state.study.built = [];
+      state.study.checked = false;
+      state.study.correct = false;
+      state.study.flags = [];
+    }
+    function renderStudyOverlay() {
+      const d = state.store.diaries.find(x => x.date === state.study.diaryId);
+      if (!d) return closeOverlay();
+      const enSents = splitSents(d.en);
+      const koSents = splitSents(d.ko);
+      const curEn = enSents[state.study.idx] || '';
+      const curKo = koSents[state.study.idx] || koSents[koSents.length - 1] || '';
+
+      let body = '';
+      if (state.study.mode === 'block') {
+        const total = tokenize(curEn).length;
+        const filled = state.study.built.length;
+        const btnLabel = state.study.correct ? '🎉 다음 문장 ›' : (filled < total ? `채점 (${filled}/${total})` : '✅ 맞춰보기');
+        body = `
+          <div class="bg-white rounded-[18px] p-4 border border-[#dfe7dc] text-center space-y-1">
+            <p class="text-[11px] font-bold text-[#1f5a2e]">한국어 뜻을 보고 영어 블록을 순서대로 놓으세요 (${state.study.idx+1}/${enSents.length})</p>
+            <p class="text-[16px] font-extrabold">${esc(curKo)}</p>
+          </div>
+          <div class="min-h-[82px] bg-[#e6efe5]/80 rounded-[18px] p-3 border-2 border-dashed border-[#a6bea4] flex flex-wrap gap-1.5 items-center justify-center ${state.study.checked && !state.study.correct ? 'shake' : ''}">
+            ${state.study.built.map((t, i) => `<button onclick="state.study.built.splice(${i},1)[0].used=false;state.study.checked=false;renderStudyOverlay();" class="px-3 py-1.5 rounded-xl text-[13.5px] font-bold text-white ${state.study.checked?(state.study.flags[i]?'bg-emerald-600':'bg-red-500'):'bg-[#1f5a2e]'}">${esc(t.text)}</button>`).join('') || '<span class="text-[12px] text-[#617063]">아래 단어를 순서대로 탭하세요</span>'}
+          </div>
+          <div class="flex flex-wrap gap-1.5 justify-center">
+            ${state.study.tokens.map(t => `<button ${t.used?'disabled':''} onclick="const x=state.study.tokens.find(k=>k.id===${t.id});x.used=true;state.study.built.push(x);renderStudyOverlay();" class="px-3 py-1.5 rounded-xl text-[13.5px] font-bold border ${t.used?'bg-[#dce5d9] text-transparent border-transparent':'bg-white border-[#dfe7dc] shadow-sm'}">${esc(t.text)}</button>`).join('')}
+          </div>
+          <div class="grid grid-cols-2 gap-2 pt-2">
+            <button onclick="speak('${curEn.replace(/'/g,"\\'")}',0.95)" class="py-3 rounded-xl bg-white border border-[#dfe7dc] text-[13px] font-bold">🔊 듣기</button>
+            <button onclick="onBlockMainBtn()" class="py-3 rounded-xl ${filled===total||state.study.correct?'bg-[#1f5a2e] text-white':'bg-[#e6efe5] text-[#1f5a2e]'} text-[13.5px] font-extrabold">${btnLabel}</button>
+          </div>
+        `;
+      } else {
+        body = enSents.map((en, i) => `
+          <div class="bg-white rounded-[18px] p-4 border border-[#dfe7dc] space-y-2">
+            <div class="flex justify-between items-center">
+              <span class="text-[11px] font-bold bg-[#e6efe5] text-[#1f5a2e] px-2.5 py-0.5 rounded-full">문장 ${i+1}</span>
+              <button onclick="state.study.shadowHidden[${i}]=!state.study.shadowHidden[${i}];renderStudyOverlay();" class="text-[11px] font-bold bg-[#f1f5ef] px-2.5 py-1 rounded-full">${state.study.shadowHidden[i]?'영어 보기':'영어 가리기'}</button>
+            </div>
+            <p class="text-[13px] text-[#617063]">${esc(koSents[i] || '')}</p>
+            ${state.study.shadowHidden[i] ? `<p class="text-[12px] italic text-[#9aa69b]">한국어만 보고 먼저 말해보세요!</p>` : `<p class="text-[15px] font-bold leading-relaxed">${linkWords(en)}</p>`}
+            <div class="grid grid-cols-2 gap-2">
+              <button onclick="speak('${en.replace(/'/g,"\\'")}',1.0)" class="py-2 rounded-xl bg-[#e6efe5] text-[#1f5a2e] text-[12px] font-bold">🔊 1.0x 듣기</button>
+              <button onclick="speak('${en.replace(/'/g,"\\'")}',0.75)" class="py-2 rounded-xl bg-[#f6f8f4] border border-[#dfe7dc] text-[12px] font-bold">🐢 0.75x 천천히</button>
+            </div>
+          </div>
+        `).join('');
+      }
+
+      openOverlay(`
+        <header class="safe-top flex items-center justify-between px-4 pb-3 bg-white border-b border-[#dfe7dc]">
+          <button onclick="closeOverlay()" class="w-9 h-9 rounded-full bg-[#f6f8f4] font-bold">✕</button>
+          <span class="text-[14px] font-extrabold">영어 공부 스튜디오</span>
+          <span class="text-[12px] font-extrabold bg-[#e6efe5] text-[#1f5a2e] px-3 py-1 rounded-full">🔥${state.study.combo} · ${state.store.xp} XP</span>
+        </header>
+        <div class="px-4 pt-3">
+          <div class="grid grid-cols-2 gap-1 bg-[#e6efe5] p-1 rounded-xl">
+            <button onclick="state.study.mode='block';renderStudyOverlay();" class="py-2 rounded-lg text-[12.5px] font-bold ${state.study.mode==='block'?'bg-white text-[#1f5a2e] shadow-sm':'text-[#617063]'}">🧩 블록 조립</button>
+            <button onclick="state.study.mode='shadow';renderStudyOverlay();" class="py-2 rounded-lg text-[12.5px] font-bold ${state.study.mode==='shadow'?'bg-white text-[#1f5a2e] shadow-sm':'text-[#617063]'}">🎧 쉐도잉 (단어 탭)</button>
+          </div>
+        </div>
+        <div class="flex-1 overflow-y-auto px-4 py-4 space-y-3">${body}</div>
+      `);
+    }
+    function onBlockMainBtn() {
+      const d = state.store.diaries.find(x => x.date === state.study.diaryId);
+      const enSents = splitSents(d.en);
+      if (state.study.correct) {
+        state.study.idx = (state.study.idx + 1) % enSents.length;
+        setupStudyBlock(enSents[state.study.idx]);
+        renderStudyOverlay();
+        return;
+      }
+      const curEn = enSents[state.study.idx];
+      const target = tokenize(curEn);
+      state.study.flags = state.study.built.map((t, i) => norm(t.text) === norm(target[i]));
+      state.study.checked = true;
+      state.study.correct = state.study.built.length === target.length && state.study.flags.every(Boolean);
+      if (state.study.correct) {
+        state.study.combo += 1;
+        state.store.xp = (state.store.xp || 0) + 20;
+        saveStore();
+        speak(curEn, 0.95);
+        showToast('정답! +20 XP 🎉');
+      } else {
+        state.study.combo = 0;
+        showToast('틀린 단어를 다시 확인해 보세요!');
+      }
+      renderStudyOverlay();
+    }
+
+    // ---------- 2. 롤플레이 탭 (한·영 정리 표 + 단어 클릭 뜻) ----------
+    function renderRoleplayTab(el) {
+      el.innerHTML = `
+        <div class="safe-top px-4 pb-6 space-y-4">
+          <h1 class="text-[20px] font-extrabold">롤플레이</h1>
+          ${ROLEPLAY_TOPICS.map(t => `
+            <div class="bg-white rounded-[20px] p-4 border border-[#dfe7dc] space-y-2 shadow-sm">
+              <div class="flex justify-between items-center">
+                <span class="text-[11px] font-bold bg-[#e6efe5] text-[#1f5a2e] px-2.5 py-0.5 rounded-full">${esc(t.tag)}</span>
+                <button onclick="openRoleplayChat('${t.id}')" class="px-4 py-1.5 rounded-full bg-[#1f5a2e] text-white text-[12.5px] font-bold">대화 시작</button>
+              </div>
+              <p class="text-[16px] font-extrabold">${esc(t.title)}</p>
+              <p class="text-[13px] text-[#617063]">"${esc(t.openingEn)}"</p>
+            </div>
+          `).join('')}
+        </div>
+      `;
+    }
+    function openRoleplayChat(topicId) {
+      const t = ROLEPLAY_TOPICS.find(x => x.id === topicId);
+      state.rp.topic = t;
+      state.rp.messages = [{ role: 'ai', en: t.openingEn, ko: t.openingKo }];
+      renderRoleplayChat();
+    }
+    function renderRoleplayChat() {
+      const t = state.rp.topic;
+      openOverlay(`
+        <header class="safe-top flex items-center justify-between px-4 pb-3 bg-white border-b border-[#dfe7dc]">
+          <button onclick="closeOverlay()" class="w-9 h-9 rounded-full bg-[#f6f8f4] font-bold">✕</button>
+          <span class="text-[14px] font-extrabold">${esc(t.title)}</span>
+          <span class="text-[11px] font-bold text-[#1f5a2e] bg-[#e6efe5] px-2.5 py-1 rounded-full">${esc(t.tag)}</span>
+        </header>
+        <div id="rp-scroll" class="flex-1 overflow-y-auto px-4 py-4 space-y-3">
+          ${state.rp.messages.map(m => m.role === 'user' ? `
+            <div class="flex flex-col items-end space-y-1.5">
+              <div class="bg-[#1f5a2e] text-white rounded-2xl rounded-tr-sm px-3.5 py-2.5 text-[14px] font-semibold max-w-[85%]">${esc(m.text)}</div>
+              ${m.table && m.table.length ? `
+                <div class="w-full bg-white rounded-xl border border-[#dfe7dc] overflow-hidden text-[12px]">
+                  <div class="grid grid-cols-2 bg-[#e6efe5] text-[#1f5a2e] font-bold px-3 py-1.5"><span>한국어</span><span>자연스러운 영어</span></div>
+                  ${m.table.map(row => `<div class="grid grid-cols-2 px-3 py-2 border-t border-[#f0f4ee] gap-2"><span class="text-[#617063]">${esc(row.ko)}</span><span class="font-bold">${linkWords(row.en)}</span></div>`).join('')}
+                </div>
+              ` : ''}
+            </div>
+          ` : `
+            <div class="flex items-start gap-2">
+              <div class="shrink-0 mt-1">${getMascotSVG(32)}</div>
+              <div class="bg-white border border-[#dfe7dc] rounded-2xl rounded-tl-sm p-3.5 max-w-[85%] space-y-1.5 shadow-sm">
+                <p class="text-[14px] font-bold leading-relaxed">${linkWords(m.en)}</p>
+                <p class="text-[12.5px] text-[#617063] pt-1 border-t border-[#f0f4ee]">${esc(m.ko)}</p>
+                <button onclick="speak('${m.en.replace(/'/g,"\\'")}',0.95)" class="text-[11px] font-bold text-[#1f5a2e]">🔊 듣기</button>
+              </div>
+            </div>
+          `).join('')}
+        </div>
+        <div class="p-3 bg-white border-t border-[#dfe7dc] safe-bottom flex gap-2">
+          <input id="rp-in" type="text" placeholder="영어 또는 한국어로 답변해 보세요..." class="flex-1 bg-[#f6f8f4] border border-[#dfe7dc] rounded-full px-4 py-2.5 text-[13.5px] focus:outline-none" onkeydown="if(event.key==='Enter')sendRoleplayMsg()" />
+          <button onclick="sendRoleplayMsg()" class="w-10 h-10 rounded-full bg-[#1f5a2e] text-white font-bold shrink-0">➤</button>
+        </div>
+      `);
+      const sc = document.getElementById('rp-scroll');
+      if (sc) sc.scrollTop = sc.scrollHeight;
+    }
+    async function sendRoleplayMsg() {
+      const inp = document.getElementById('rp-in');
+      const text = (inp?.value || '').trim();
+      if (!text) return;
+      inp.value = '';
+      const userMsg = { role: 'user', text, table: [] };
+      state.rp.messages.push(userMsg);
+      renderRoleplayChat();
+      try {
+        const prompt = `역할극 주제: "${state.rp.topic.title}"
+사용자 입력: "${text}"
+사용자가 한국어나 어색한 영어로 말했어도 자연스러운 영어 표현으로 정리해 table 배열에 넣고, 대화를 이어갈 다음 AI 대사를 JSON으로만 답해줘:
+{"table":[{"ko":"사용자 의도 한국어","en":"Natural English"}],"replyEn":"다음 AI 영어 대사","replyKo":"한국어 뜻"}`;
+        const obj = parseJsonSafe(await callGemini([{ role: 'user', parts: [{ text: prompt }] }], true));
+        userMsg.table = Array.isArray(obj.table) ? obj.table : [];
+        state.rp.messages.push({ role: 'ai', en: obj.replyEn || 'Got it! Tell me more.', ko: obj.replyKo || '알겠어요! 더 말해 주세요.' });
+      } catch (err) {
+        showToast(err.message);
+      }
+      renderRoleplayChat();
+    }
+
+    // ---------- 3. 라이브러리 탭 ----------
+    function renderLibraryTab(el) {
+      el.innerHTML = `
+        <div class="safe-top px-4 pb-6 space-y-4">
+          <h1 class="text-[20px] font-extrabold">라이브러리</h1>
+          <div class="bg-white rounded-[20px] p-4 border border-[#dfe7dc] space-y-2.5">
+            <p class="text-[14px] font-extrabold text-[#1f5a2e]">내 단어장 (${state.store.vocab.length})</p>
+            ${state.store.vocab.length ? state.store.vocab.map((v, i) => `
+              <div class="flex items-center justify-between py-2 border-t border-[#f0f4ee]">
+                <div>
+                  <p class="text-[14px] font-bold">${esc(v.word)}</p>
+                  <p class="text-[12px] text-[#617063]">${esc(v.meaning)}</p>
+                </div>
+                <div class="flex gap-1.5">
+                  <button onclick="speak('${v.word.replace(/'/g,"\\'")}',0.9)" class="px-2.5 py-1 rounded-full bg-[#e6efe5] text-[#1f5a2e] text-[11px] font-bold">🔊</button>
+                  <button onclick="state.store.vocab.splice(${i},1);saveStore();renderMain();" class="px-2 py-1 rounded-full bg-red-50 text-red-600 text-[11px] font-bold">삭제</button>
+                </div>
+              </div>
+            `).join('') : `<p class="text-[12.5px] text-[#617063]">쉐도잉이나 롤플레이에서 영어 단어를 탭해 저장해 보세요!</p>`}
+          </div>
+        </div>
+      `;
+    }
+
+    // ---------- 4. 설정 탭 ----------
+    function renderSettingsTab(el) {
+      el.innerHTML = `
+        <div class="safe-top px-4 pb-6 space-y-4">
+          <h1 class="text-[20px] font-extrabold">설정</h1>
+          <div class="bg-white rounded-[20px] p-4 border border-[#dfe7dc] space-y-3">
+            <p class="text-[14.5px] font-extrabold">🔑 Gemini API 키</p>
+            <input id="key-in" type="password" value="${esc(lsGet(API_KEY_STORAGE,''))}" placeholder="AIza... 키 입력" class="w-full bg-[#f6f8f4] border border-[#dfe7dc] rounded-xl px-3.5 py-2.5 text-[13.5px]" />
+            <button onclick="lsSet(API_KEY_STORAGE,document.getElementById('key-in').value.trim());showToast('API 키 저장 완료!');" class="w-full py-2.5 rounded-xl bg-[#1f5a2e] text-white text-[13.5px] font-bold">저장</button>
+          </div>
+        </div>
+      `;
+    }
+
+    document.querySelectorAll('.nav-btn').forEach(b => b.addEventListener('click', () => setTab(b.dataset.tab)));
+    setTab('diary');
+  </script>
+</body>
+</html>
